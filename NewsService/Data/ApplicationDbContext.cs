@@ -1,5 +1,6 @@
 ﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
+using NewsService.Models;
 
 namespace NewsService.Data
 {
@@ -9,5 +10,9 @@ namespace NewsService.Data
             : base(options)
         {
         }
+
+     
+        public DbSet<Category> Categories { get; set; }
+        public DbSet<Article> Articles { get; set; }
     }
 }
